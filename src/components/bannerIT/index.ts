@@ -1,0 +1,1 @@
+export { BannerIT } from './ui'

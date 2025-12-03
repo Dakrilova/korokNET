@@ -1,0 +1,1 @@
+export { Adminka } from './ui'
